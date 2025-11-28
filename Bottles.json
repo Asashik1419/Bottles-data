@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "weight": "50g",
+    "usageDuration": "6 months",
+    "suitableFor": "cold",
+    "price": 10,
+    "img": "https://example.com/images/aquafina-500ml.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Bisleri",
+    "capacity": "1L",
+    "material": "Plastic",
+    "weight": "100g",
+    "usageDuration": "1 year",
+    "suitableFor": "cold",
+    "price": 15,
+    "img": "https://example.com/images/bisleri-1l.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Nalgene",
+    "capacity": "750ml",
+    "material": "BPA-Free Plastic",
+    "weight": "150g",
+    "usageDuration": "2 years",
+    "suitableFor": "hot & cold",
+    "price": 25,
+    "img": "https://example.com/images/nalgene-750ml.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Hydro Flask",
+    "capacity": "500ml",
+    "material": "Stainless Steel",
+    "weight": "300g",
+    "usageDuration": "5 years",
+    "suitableFor": "hot & cold",
+    "price": 35,
+    "img": "https://example.com/images/hydroflask-500ml.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Coca-Cola Dasani",
+    "capacity": "1.5L",
+    "material": "Plastic",
+    "weight": "150g",
+    "usageDuration": "1 year",
+    "suitableFor": "cold",
+    "price": 20,
+    "img": "https://example.com/images/dasani-1.5l.jpg"
+  }
+]
